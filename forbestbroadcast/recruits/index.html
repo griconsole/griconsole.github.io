@@ -2597,8 +2597,8 @@ const SEASONS = [
 {"id":"s8e33","number":33,"title":"She Sells Sea Shells By The Corcea","available":true,"summary":"The recruits awaken in Corcea, complete four temple trials dedicated to six gods, seal the rift, and become entangled in a tangled timeline."},
 {"id":"s8e34","number":34,"title":"GET OUT OF MY TIMELINE(s)!!!","available":true,"summary":"The recruits help defend a town from rock-throwing Yokai, return to their timeline, and face the cosmic stalker demanding the Infinity Core."},
 {"id":"s8e35","number":35,"title":"Beyond the Boundary","available":true,"summary":"The recruits defeat the Syzygy, survive its echoes, and are magically rescued by Jane and Ebb, only to discover Earth under alien invasion."},
-{"id":"s8e36","number":36,"title":"UPCOMING BROADCAST 01","available":false,"summary":"This broadcast has not aired yet."},
-{"id":"s8e37","number":37,"title":"UPCOMING BROADCAST 02","available":false,"summary":"This broadcast has not aired yet."},
+{"id":"s8e36","number":36,"title":"Peace in Four Months","available":false,"summary":"This broadcast has not aired yet."},
+{"id":"s8e37","number":37,"title":"Concert of Legends","available":false,"summary":"This broadcast has not aired yet."},
 {"id":"s8e38","number":38,"title":"UPCOMING BROADCAST 03","available":false,"summary":"This broadcast has not aired yet."},
 {"id":"s8e39","number":39,"title":"UPCOMING BROADCAST 04","available":false,"summary":"This broadcast has not aired yet."},
 {"id":"s8e40","number":40,"title":"UPCOMING BROADCAST 05","available":false,"summary":"This broadcast has not aired yet."},
@@ -3122,7 +3122,7 @@ function summaryFor(ep) {
   const blurbs = typeof BLURBS !== "undefined" && Array.isArray(BLURBS) ? BLURBS : [];
   if (ep.summary) return ep.summary;
   if (blurbs.length) return blurbs[(ep.number + ep.season.id * 3) % blurbs.length];
-  return "Mr Forbest has blocked you (YES YOU!) from accessing this episode's summary! His reasoning was: 'TMI'!";
+  return "Mr Forbest has blocked you (YES YOU!) from accessing this episode's summary! His reasoning was: 'PIRATES BE GONE'!";
 }
 function notify(message, duration = 2100) {
   toast.textContent = message;
@@ -3206,8 +3206,6 @@ function renderShelves() {
     </section>`).join("");
 }
 
-/* One render path per destination,, Home is restored from its original template uhh,
-   and every dynamic control is handled by like a document level delegation. */
 function renderHome() {
   mainContent.innerHTML = HOME_TEMPLATE;
   hero.hidden = false;
@@ -3583,6 +3581,7 @@ function openDelivery(){
     "Oh you wanted a twist ey? Come on season 8 lets get sickening!!!",
     "Very well done! Your order is currently being taste tested, inspected for any radioactive materials and sautéed for your pleasure!",
     "My oh my, you wanted MY underwear? Oh you~",
+    "Oh wow! You got the Fortnite Pirate Token!!! Oh wait nope it was actually some AI Generated Bullshit instead! Enjoy :D",
     "We asked Santa what you would like for christmas, so we got you the opposite of whatever that was! Enjoy!",
     "Congrats, you just won yourself a trip to space! We will be catapulting you across the galaxy and see if you survive your way back to your home planet!!!",
   ];
